@@ -24,6 +24,30 @@
     -->
 
     <item>
+      <title>0.33.0</title>
+      <pubDate>Tue, 29 Dec 2026 23:13:13 +0700</pubDate>
+      <sparkle:version>355</sparkle:version>
+      <sparkle:shortVersionString>0.33.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Requires macOS 14.6 or later.</p>
+        <ul>
+          <li>Voice, Convert, Teleprompter, Clipboard, Agent, Notes and Calendar are simpler: one row on top and a plain list.</li>
+          <li>Meeting notes can be written by a model on this Mac, with no key.</li>
+          <li>Notes and transcripts export as Word and PDF, and a transcript can be imported and corrected.</li>
+          <li>Studio: click the screen, camera or captions to move, size and round them.</li>
+          <li>Studio exports are about 2.7 times faster, with the same picture.</li>
+          <li>When the disk is too full to prepare the voice model, the notch says so instead of hearing nothing.</li>
+        </ul>
+        <p>The first launch prepares the voice model. Keep about 4 GB of disk space free.</p>
+      ]]></description>
+      <enclosure
+        url="https://github.com/abdullahdevrangga11/nublet-releases/releases/download/v0.33.0/Nublet-0.33.0.dmg"
+        sparkle:edSignature="PzoiY+6OZeLscTVf8z4QxVsRFC7bxvrwFHpO7mdxELGdxxw3jZxRRjse+e374F05Cix50zxtB6OL63/dEcj8DA==" length="89475878"
+        type="application/octet-stream" />
+    </item>
+
+    <item>
       <title>0.32.0</title>
       <pubDate>Fri, 11 Dec 2026 11:25:28 +0700</pubDate>
       <sparkle:version>353</sparkle:version>
