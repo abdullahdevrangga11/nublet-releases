@@ -24,6 +24,28 @@
     -->
 
     <item>
+      <title>0.34.0</title>
+      <pubDate>Thu, 31 Dec 2026 10:56:16 +0700</pubDate>
+      <sparkle:version>356</sparkle:version>
+      <sparkle:shortVersionString>0.34.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Requires macOS 14.6 or later.</p>
+        <ul>
+          <li>Studio: drag an edge to resize and the middle to move, for the screen, the camera, captions and text. The pointer shows which.</li>
+          <li>Zooms follow your typing, wherever the pointer is.</li>
+          <li>Press ⌃⌥Z while recording to mark a zoom.</li>
+          <li>Timeline clips have wider edges to grab.</li>
+        </ul>
+        <p>The first launch prepares the voice model. Keep about 4 GB of disk space free.</p>
+      ]]></description>
+      <enclosure
+        url="https://github.com/abdullahdevrangga11/nublet-releases/releases/download/v0.34.0/Nublet-0.34.0.dmg"
+        sparkle:edSignature="+zC5abdSmSl8TuGQRZTKWeNx2UdsrFyWt779Ui/K6d35gdKFBqrkcjAIf8AVDNGeAIIym6eb/Vce7M6H6Z0fAw==" length="89492257"
+        type="application/octet-stream" />
+    </item>
+
+    <item>
       <title>0.33.0</title>
       <pubDate>Tue, 29 Dec 2026 23:13:13 +0700</pubDate>
       <sparkle:version>355</sparkle:version>
